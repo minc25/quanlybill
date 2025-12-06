@@ -1,0 +1,5 @@
+{
+  "name": "BillFlow Web",
+  "description": "Hệ thống quản lý hóa đơn và vận đơn trực quan, tối ưu hóa quy trình với tính năng chú thích ảnh và phân quyền chặt chẽ.",
+  "requestFramePermissions": []
+}
